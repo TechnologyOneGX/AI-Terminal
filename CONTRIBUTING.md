@@ -1,0 +1,4 @@
+# Contributing
+Discuss significant changes in an issue or RFC before implementation. Fork, create a focused branch, link requirement/issue, add tests, run format/clippy/test, document security impact and submit PR. Do not include secrets or proprietary code. Contributions are under MIT; proposed DCO sign-off (`git commit -s`) rather than CLA, pending founder approval. AI-assisted contributions are welcome when contributor reviews, tests and takes responsibility for provenance and correctness. Do not mass-submit generated changes. Maintainers decide merges by scope, evidence, safety and maintainability. Respect the code of conduct.
+
+MIT remains active; Apache-2.0 under consideration. Record provenance and third-party notices. Proposed DCO sign-off pending maintainer adoption. Test affected features on all three OS families.

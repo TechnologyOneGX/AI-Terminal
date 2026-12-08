@@ -1,0 +1,4 @@
+# Proposed governance
+Founder is initial project lead and release maintainer; exact identity to be supplied. Public roadmap and ADRs; RFC with problem, alternatives, security/licensing impact and acceptance criteria for major changes. Maintainers promoted based on sustained review and contribution; disclose conflicts. Security-sensitive review by two maintainers when available; independent security review before beta. Founder resolves ordinary deadlocks during formative phase; publish rationale. No claim over third-party contributions beyond MIT license. Transfer/recovery of repository and signing access documented; at least two trusted maintainers with separately secured credentials before stable release. Governance changes via public RFC. No guarantee against forks under MIT.
+
+Founder-led community maintainers confirmed; GX Protocol is the stated founding organisation, legal identity and GitHub slug to verify. Optional donations do not confer decision rights.

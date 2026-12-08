@@ -1,0 +1,2 @@
+# AI contributor instructions
+Read docs/00-INDEX.md and all specifications. Implement one outcome at a time; do not invent passing evidence. Respect active MIT and no secret storage. Use real OS tests for security, not policy mocks. Keep all three OS workstreams in scope. No auto-run adapter, no provider token in child process, no unrestricted fallback. Commit changes and record evidence per docs/17-RELEASE-VERIFICATION.md. Ask maintainers for scope changes via RFC; do not silently alter confirmed decisions.

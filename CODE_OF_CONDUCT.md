@@ -1,0 +1,2 @@
+# Code of conduct
+Treat contributors respectfully. Critique ideas and code, not people. No harassment, threats, discrimination, doxxing, spam or disclosure of private information. Report conduct concerns privately to a maintainer via repository contact once established. Maintainers may remove content or restrict participation, explain decisions where privacy permits, and provide an appeal to a non-involved maintainer when available. This is a short proposed project policy, not a claim of adoption of an external code.
